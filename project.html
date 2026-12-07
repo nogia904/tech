@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Project details and live preview from Deepak Nogia's selected digital work.">
+    <title>Project details — Deepak Nogia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#project-page">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html#top" aria-label="Deepak Nogia, home">
+        <span class="wordmark-mark">DN</span>
+        <span>Deepak Nogia<span class="wordmark-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html#work">Selected work</a>
+        <a href="index.html#about">About</a>
+        <a class="nav-cta" href="index.html#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="project-detail page-wrap" id="project-page" aria-live="polite">
+      <p class="detail-loading">Loading project details…</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-wrap footer-inner">
+        <a class="footer-brand" href="index.html#top">Deepak Nogia<span>.</span></a>
+        <p>Thoughtful digital experiences, from first idea to final detail.</p>
+        <a class="back-to-top" href="index.html#work">ALL PROJECTS ↑</a>
+        <span class="footer-year">© <span id="year"></span></span>
+      </div>
+    </footer>
+  </body>
+</html>
